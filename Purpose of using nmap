@@ -1,0 +1,19 @@
+Title: Networking Basics for Cyber Security
+
+Objective:
+To understand basic network traffic using Wireshark.
+
+Tool Used:
+Wireshark
+
+Protocols Observed:
+DNS, TCP, HTTP, HTTPS
+
+Observations:
+1. DNS converts domain names into IP addresses.
+2. TCP uses a three-way handshake to establish connection.
+3. HTTP traffic is plain text and readable.
+4. HTTPS traffic is encrypted and secure.
+
+Conclusion:
+This task helped me understand how network packets flow and how secure and insecure traffic can be identified.
